@@ -5,6 +5,7 @@ import PackageDescription
 
 let package = Package(
   name: "nanopb",
+  platforms: [.watchOS(.v9)],
   products: [
     .library(
       name: "nanopb",
